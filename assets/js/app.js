@@ -15,7 +15,7 @@ const projectChecklist = [
   { stepId: "ST005", stepName: "Deploy project" }
 ];
 
- localStorage.setItem('projectArr', JSON.stringify(projectChecklist))
+//  localStorage.setItem('projectArr', JSON.stringify(projectChecklist))
 
 let getData = localStorage.getItem('projectArr')
 
@@ -96,7 +96,7 @@ function onEdit(ele){
 function onUpdateHandler(){
     let updateId = localStorage.getItem('editId')
     // cl(updateId)
-    this.removeItem('editId')
+    localStorage.removeItem('editId')
 
     let updateObj = {
         stepName : stepName.value,
